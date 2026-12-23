@@ -1,0 +1,9 @@
+[
+  {"funcion": "Subastas de viviendas y solares en Mallorca y viviendas en A Coruña (primera puja < 100.000 €)", "archivos": ["radar/subastas.py", "radar/config.py"], "como_probar": "modo_subastas(estado, bot, prueba=True): imprime los avisos sin enviarlos"},
+  {"funcion": "Pisos de banco, ocupados y anunciados en subasta", "archivos": ["radar/bancos.py"], "como_probar": "modo_bancos(estado, bot, prueba=True)"},
+  {"funcion": "Fincas para edificar y permutas", "archivos": ["radar/fincas.py", "radar/permutas.py"], "como_probar": "modo_fincas / modo_permutas con prueba=True"},
+  {"funcion": "Obra nueva y sobre plano libre (≤ 310.000 €) y protegida en toda Mallorca", "archivos": ["radar/obra_nueva.py"], "como_probar": "modo_obra_nueva(estado, bot, prueba=True)"},
+  {"funcion": "Aviso de repartos de vivienda protegida del instituto balear (web y boletín): solo Palma, Calvià y Andratx que no sean alquiler a secas; convocatorias nuevas y cada lista nueva dentro de ellas", "archivos": ["radar/obra_nueva.py", "tests/datos/ibavi_listas.html"], "como_probar": "python3 -m unittest tests.test_radar (clase Repartos) y avisar_repartos(estado, bot, True, False) contra la web real"},
+  {"funcion": "Subastas de viviendas de la Seguridad Social (Mallorca)", "archivos": ["radar/seguridad_social.py"], "como_probar": "modo(estado, bot, prueba=True)"},
+  {"funcion": "Repesca de pisos normales: pisos.com, bajadas de precio que entran en el rango y anuncios que ya tienen fotos", "archivos": ["radar/repesca.py", "tests/test_repesca.py"], "como_probar": "python3 -m radar.main repesca prueba (no envía ni guarda nada)"}
+]

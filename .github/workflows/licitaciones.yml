@@ -1,0 +1,42 @@
+name: Radar licitaciones (cada 3 h)
+on:
+  schedule:
+    - cron: "22,52 6-21 * * *"   # GitHub se salta pasadas: se intenta a menudo y solo trabaja si han pasado 170 min
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: radar-estado
+  cancel-in-progress: false
+jobs:
+  licitaciones:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      RADAR_CHATS: ${{ secrets.RADAR_CHATS }}
+      RADAR_ORIGEN: ${{ secrets.RADAR_ORIGEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: ¿Toca ya?
+        id: toca
+        run: |
+          ultima=$(cat estado/ultima-licitaciones.txt 2>/dev/null || echo 0)
+          if [ "${{ github.event_name }}" != "schedule" ] || [ $(( ($(date +%s) - ultima) / 60 )) -ge 170 ]; then
+            date +%s > estado/ultima-licitaciones.txt; echo "si=1" >> "$GITHUB_OUTPUT"
+          else echo "Aún no toca"; fi
+      - name: Buscar licitaciones nuevas
+        if: steps.toca.outputs.si
+        env:
+          PYTHONUNBUFFERED: "1"
+          TELEGRAM_TOKEN_LICITACIONES: ${{ secrets.TELEGRAM_TOKEN_LICITACIONES }}
+        run: |
+          python3 -m pip install --user --break-system-packages -q pypdf || true
+          sudo apt-get install -y -qq --no-install-recommends tesseract-ocr tesseract-ocr-spa tesseract-ocr-cat poppler-utils >/dev/null || true
+          python3 -m radar.main licitaciones
+      - name: Guardar estado
+        if: always() && steps.toca.outputs.si
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "radar-bot@users.noreply.github.com"
+          git add estado/
+          git diff --cached --quiet || (git commit -qm "estado: licitaciones" && git pull -q --rebase && git push -q)

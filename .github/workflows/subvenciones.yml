@@ -1,0 +1,38 @@
+name: Radar subvenciones (2 veces al día)
+on:
+  schedule:
+    - cron: "12 7-10,15-18 * * *"   # GitHub se salta pasadas: se intenta a menudo y solo trabaja si han pasado 420 min
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: radar-estado
+  cancel-in-progress: false
+jobs:
+  subvenciones:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      RADAR_CHATS: ${{ secrets.RADAR_CHATS }}
+      RADAR_ORIGEN: ${{ secrets.RADAR_ORIGEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: ¿Toca ya?
+        id: toca
+        run: |
+          ultima=$(cat estado/ultima-subvenciones.txt 2>/dev/null || echo 0)
+          if [ "${{ github.event_name }}" != "schedule" ] || [ $(( ($(date +%s) - ultima) / 60 )) -ge 420 ]; then
+            date +%s > estado/ultima-subvenciones.txt; echo "si=1" >> "$GITHUB_OUTPUT"
+          else echo "Aún no toca"; fi
+      - name: Buscar subvenciones nuevas
+        if: steps.toca.outputs.si
+        env:
+          TELEGRAM_TOKEN_SUBVENCIONES: ${{ secrets.TELEGRAM_TOKEN_SUBVENCIONES }}
+        run: python3 -m radar.main subvenciones
+      - name: Guardar estado
+        if: always() && steps.toca.outputs.si
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "radar-bot@users.noreply.github.com"
+          git add estado/
+          git diff --cached --quiet || (git commit -qm "estado: subvenciones" && git pull -q --rebase && git push -q)

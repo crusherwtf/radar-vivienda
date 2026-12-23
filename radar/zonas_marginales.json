@@ -1,0 +1,463 @@
+{
+ "jaen-capital": {
+  "zonas": [
+   "Ctra. Circunvalación - La Magdalena"
+  ],
+  "claves": [
+   "101 viviendas",
+   "antonio diaz",
+   "antonio díaz",
+   "las protegidas",
+   "poligono del valle",
+   "polígono del valle",
+   "san vicente de paul",
+   "san vicente de paúl"
+  ]
+ },
+ "segovia-capital": {
+  "zonas": [],
+  "claves": []
+ },
+ "albacete-capital": {
+  "zonas": [
+   "La Milagrosa"
+  ],
+  "claves": [
+   "600 viviendas",
+   "el cerrico",
+   "milagrosa"
+  ]
+ },
+ "valencia-capital": {
+  "zonas": [],
+  "claves": [
+   "casitas rosas",
+   "natzaret",
+   "nazaret",
+   "orriols"
+  ]
+ },
+ "a-coruna-capital": {
+  "zonas": [],
+  "claves": []
+ },
+ "ponferrada": {
+  "zonas": [],
+  "claves": []
+ },
+ "toledo-capital": {
+  "zonas": [],
+  "claves": [
+   "cerro de los palos"
+  ]
+ },
+ "teruel-capital": {
+  "zonas": [],
+  "claves": []
+ },
+ "aviles": {
+  "zonas": [],
+  "claves": []
+ },
+ "jerez-de-la-frontera": {
+  "zonas": [
+   "Picadueñas"
+  ],
+  "claves": [
+   "picaduenas",
+   "picadueñas"
+  ]
+ },
+ "lorca": {
+  "zonas": [],
+  "claves": []
+ },
+ "sabadell": {
+  "zonas": [],
+  "claves": [
+   "can puiggener",
+   "torre-romeu"
+  ]
+ },
+ "murcia-capital": {
+  "zonas": [],
+  "claves": [
+   "barrio de la paz",
+   "barriomar",
+   "la paz-la fama"
+  ]
+ },
+ "almeria-capital": {
+  "zonas": [
+   "Esperanza - Quemadero"
+  ],
+  "claves": [
+   "araceli",
+   "el puche",
+   "fuentecica",
+   "la chanca",
+   "los almendros",
+   "pescaderia",
+   "pescadería",
+   "piedras redondas",
+   "quemadero"
+  ]
+ },
+ "cordoba-capital": {
+  "zonas": [],
+  "claves": [
+   "barrio de las palmeras",
+   "las moreras",
+   "palmeras-electromecánicas",
+   "parque azahara",
+   "poligono del guadalquivir",
+   "polígono del guadalquivir"
+  ]
+ },
+ "sevilla-capital": {
+  "zonas": [],
+  "claves": [
+   "3000 viviendas",
+   "el vacie",
+   "las letanias",
+   "las letanías",
+   "los pajaritos",
+   "martínez montañés",
+   "murillo-antonio machado",
+   "palmete",
+   "poligono norte",
+   "poligono sur",
+   "polígono norte",
+   "polígono sur",
+   "su eminencia",
+   "torreblanca",
+   "tres barrios",
+   "tres mil viviendas"
+  ]
+ },
+ "vigo": {
+  "zonas": [],
+  "claves": []
+ },
+ "palencia-capital": {
+  "zonas": [],
+  "claves": [
+   "casas del hogar"
+  ]
+ },
+ "talavera-de-la-reina": {
+  "zonas": [],
+  "claves": []
+ },
+ "huesca-capital": {
+  "zonas": [],
+  "claves": []
+ },
+ "santander": {
+  "zonas": [],
+  "claves": []
+ },
+ "algeciras": {
+  "zonas": [],
+  "claves": [
+   "el saladillo",
+   "la pinera",
+   "la piñera"
+  ]
+ },
+ "orihuela": {
+  "zonas": [],
+  "claves": []
+ },
+ "terrassa": {
+  "zonas": [],
+  "claves": [
+   "ca n'anglada",
+   "ca n’anglada",
+   "can anglada",
+   "la maurina",
+   "torre-sana"
+  ]
+ },
+ "zamora-capital": {
+  "zonas": [],
+  "claves": []
+ },
+ "ciudad-real-capital": {
+  "zonas": [],
+  "claves": []
+ },
+ "cartagena": {
+  "zonas": [],
+  "claves": [
+   "lo campano",
+   "los mateos"
+  ]
+ },
+ "granada-capital": {
+  "zonas": [
+   "Norte"
+  ],
+  "claves": [
+   "almanjayar",
+   "almanjáyar",
+   "caseria de montijo",
+   "casería de montijo",
+   "poligono de cartuja",
+   "polígono de cartuja",
+   "santa adela"
+  ]
+ },
+ "pontevedra-capital": {
+  "zonas": [],
+  "claves": []
+ },
+ "salamanca-capital": {
+  "zonas": [],
+  "claves": []
+ },
+ "guadalajara-capital": {
+  "zonas": [],
+  "claves": []
+ },
+ "logrono": {
+  "zonas": [],
+  "claves": []
+ },
+ "torrelavega": {
+  "zonas": [],
+  "claves": []
+ },
+ "cadiz-capital": {
+  "zonas": [],
+  "claves": [
+   "barriada de la paz",
+   "cerro del moro",
+   "guillen moreno",
+   "guillén moreno",
+   "segunda aguada"
+  ]
+ },
+ "gandia": {
+  "zonas": [],
+  "claves": []
+ },
+ "manresa": {
+  "zonas": [],
+  "claves": [
+   "les escodines"
+  ]
+ },
+ "huelva-capital": {
+  "zonas": [
+   "La Orden"
+  ],
+  "claves": [
+   "el torrejon",
+   "el torrejón",
+   "marismas del odiel",
+   "perez cubillas",
+   "pérez cubillas"
+  ]
+ },
+ "badajoz-capital": {
+  "zonas": [
+   "Cerro de Reyes"
+  ],
+  "claves": [
+   "cerro de reyes"
+  ]
+ },
+ "elche-elx": {
+  "zonas": [],
+  "claves": [
+   "carrus",
+   "carrús",
+   "los palmerales",
+   "toscar"
+  ]
+ },
+ "valladolid-capital": {
+  "zonas": [
+   "Pajarillos Bajos"
+  ],
+  "claves": [
+   "29 de octubre",
+   "barrio españa",
+   "las viudas",
+   "pajarillos"
+  ]
+ },
+ "santiago-de-compostela": {
+  "zonas": [],
+  "claves": []
+ },
+ "burgos-capital": {
+  "zonas": [],
+  "claves": []
+ },
+ "puertollano": {
+  "zonas": [],
+  "claves": []
+ },
+ "pamplona-iruna": {
+  "zonas": [],
+  "claves": []
+ },
+ "bilbao": {
+  "zonas": [],
+  "claves": [
+   "otxarkoaga"
+  ]
+ },
+ "motril": {
+  "zonas": [],
+  "claves": []
+ },
+ "tarragona-capital": {
+  "zonas": [],
+  "claves": [
+   "bonavista",
+   "campclar",
+   "part baixa",
+   "torreforta"
+  ]
+ },
+ "lleida-capital": {
+  "zonas": [
+   "Mariola"
+  ],
+  "claves": [
+   "blocs joan carles",
+   "mariola"
+  ]
+ },
+ "caceres-capital": {
+  "zonas": [],
+  "claves": [
+   "aldea moret"
+  ]
+ },
+ "alicante-alacant": {
+  "zonas": [
+   "Norte"
+  ],
+  "claves": [
+   "400 viviendas",
+   "colonia requena",
+   "cuatrocientas viviendas",
+   "juan xxiii",
+   "nou alacant",
+   "sidi ifni",
+   "sidi-ifni",
+   "virgen del carmen",
+   "virgen del remedio"
+  ]
+ },
+ "ourense-capital": {
+  "zonas": [],
+  "claves": [
+   "as camelias",
+   "covadonga"
+  ]
+ },
+ "ferrol": {
+  "zonas": [],
+  "claves": []
+ },
+ "soria-capital": {
+  "zonas": [],
+  "claves": []
+ },
+ "merida": {
+  "zonas": [],
+  "claves": [
+   "cruzcampo",
+   "san lazaro",
+   "san lázaro"
+  ]
+ },
+ "oviedo": {
+  "zonas": [],
+  "claves": []
+ },
+ "linares": {
+  "zonas": [
+   "Arrayanes"
+  ],
+  "claves": [
+   "arrayanes",
+   "barrio de el cerro",
+   "barrio el cerro",
+   "barrio la esperanza",
+   "la zarzuela"
+  ]
+ },
+ "alcoy-alcoi": {
+  "zonas": [],
+  "claves": []
+ },
+ "reus": {
+  "zonas": [],
+  "claves": []
+ },
+ "castellon-de-la-plana-castello-de-la-plana": {
+  "zonas": [],
+  "claves": [
+   "grupo san lorenzo",
+   "perpetuo socorro"
+  ]
+ },
+ "leon-capital": {
+  "zonas": [],
+  "claves": []
+ },
+ "zaragoza-capital": {
+  "zonas": [],
+  "claves": []
+ },
+ "lugo-capital": {
+  "zonas": [],
+  "claves": []
+ },
+ "avila-capital": {
+  "zonas": [],
+  "claves": []
+ },
+ "cuenca-capital": {
+  "zonas": [],
+  "claves": []
+ },
+ "plasencia": {
+  "zonas": [],
+  "claves": []
+ },
+ "gijon": {
+  "zonas": [],
+  "claves": []
+ },
+ "ubeda": {
+  "zonas": [],
+  "claves": [
+   "los cerros"
+  ]
+ },
+ "elda": {
+  "zonas": [],
+  "claves": [
+   "tafalera"
+  ]
+ },
+ "girona-capital": {
+  "zonas": [],
+  "claves": [
+   "font de la polvora",
+   "font de la pólvora",
+   "vila-roja",
+   "vilaroja"
+  ]
+ },
+ "mallorca-propia": [
+  "son banya"
+ ]
+}
