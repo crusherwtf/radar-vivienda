@@ -30085,12 +30085,6 @@
 "rec": false,
 "titulo": "Resolución de 12 de noviembre de 2026 de la Dirección General del Instituto de la Cinematografía y de las Artes Audiovisuales, por la que se convocan para el año 2027 ayudas a la producción de cortometrajes realizados."
 },
-"943899": {
-"f": "2026-11-23",
-"fin": "",
-"rec": false,
-"titulo": "Concesión directa de una subvención a la sociedad de garantía recíproca Audiovisual Fianzas SGR (CREA SGR) para facilitar el acceso a la financiación por parte de las PYMEs del sector audiovisual."
-},
 "944442": {
 "f": "2026-11-25",
 "fin": "2026-12-18",
@@ -30114,9 +30108,15 @@
 "fin": "2027-10-31",
 "rec": false,
 "titulo": "Resolución del presidente de la Agencia de Desarrollo Regional de las Illes Balears (ADRBalears) por la que se aprueba la convocatoria de la línea de préstamos participativos para pymes innovadoras de base tecnológica para los años 2026-2027"
+},
+"951267": {
+"f": "2026-12-24",
+"fin": "",
+"rec": false,
+"titulo": "Resolución de 23 de diciembre de 2026, del Presidente de Puertos del Estado, por la que se convocan ayudas públicas correspondientes al año 2026, para la innovación en el sector portuario (\"Puertos 4.0\"), en la modalidad de proyectos pre-comerciales"
 }
 },
-"ultima": "2026-12-23",
+"ultima": "2026-12-24",
 "vistas": {
 "939276": "2026-11-10",
 "939318": "2026-11-10",
@@ -30764,7 +30764,12 @@
 "950939": "2026-12-22",
 "950940": "2026-12-22",
 "950950": "2026-12-22",
-"950974": "2026-12-22"
+"950974": "2026-12-22",
+"951161": "2026-12-24",
+"951261": "2026-12-24",
+"951267": "2026-12-24",
+"951426": "2026-12-24",
+"951459": "2026-12-24"
 }
 },
 "tg_offset": 0,
