@@ -7833,6 +7833,10 @@
 "nota": "piden ENS medio o alto",
 "puede": false
 },
+"21205111": {
+"nota": "pliegos no descargables o ilegibles",
+"puede": false
+},
 "cat-300947828": {
 "nota": "procedimiento abreviado: no piden facturación, trabajos previos ni personal cualificado",
 "puede": true
@@ -7943,9 +7947,9 @@
 }
 },
 "ultimas": {
-"agregadas": "2026-12-24T02:00:32.127+01:00",
+"agregadas": "2026-12-25T01:00:08.032+01:00",
 "cataluna": "2026-12-24T11:00:00+01:00",
-"estado": "2026-12-23T20:12:48.464+01:00",
+"estado": "2026-12-24T19:59:25.909+01:00",
 "euskadi": "2026-12-23T00:00:00+01:00",
 "galicia": "2026-12-24T13:51:00+01:00"
 }
