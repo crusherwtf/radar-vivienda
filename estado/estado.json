@@ -6794,6 +6794,7 @@
 "21088417": "2026-12-11",
 "21158150": "2026-12-19",
 "21194448": "2026-12-25",
+"21223106": "2026-12-29",
 "cat-300947828": "2026-12-22",
 "cat-300970398": "2026-12-16"
 },
@@ -7890,6 +7891,18 @@
 "nota": "piden haber facturado al menos 49.445 € al año",
 "puede": false
 },
+"21223047": {
+"nota": "hay que acreditar solvencia (facturación o trabajos previos)",
+"puede": false
+},
+"21223106": {
+"nota": "procedimiento abreviado: no piden facturación, trabajos previos ni personal cualificado",
+"puede": true
+},
+"21223157": {
+"nota": "piden haber facturado al menos 41.952 € al año",
+"puede": false
+},
 "cat-300947828": {
 "nota": "procedimiento abreviado: no piden facturación, trabajos previos ni personal cualificado",
 "puede": true
@@ -8014,7 +8027,7 @@
 "ultimas": {
 "agregadas": "2026-12-29T02:00:02.485+01:00",
 "cataluna": "2026-12-28T20:46:00+01:00",
-"estado": "2026-12-28T20:03:00.665+01:00",
+"estado": "2026-12-29T20:06:01.636+01:00",
 "euskadi": "2026-12-28T00:00:00+01:00",
 "galicia": "2026-12-29T15:41:00+01:00"
 }
