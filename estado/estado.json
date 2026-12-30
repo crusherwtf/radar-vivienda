@@ -8005,6 +8005,18 @@
 "nota": "piden haber facturado al menos 28.554 € al año",
 "puede": false
 },
+"cat-300983563": {
+"nota": "hay que acreditar solvencia (facturación o trabajos previos)",
+"puede": false
+},
+"cat-300983917": {
+"nota": "hay que acreditar solvencia (facturación o trabajos previos)",
+"puede": false
+},
+"cat-300984360": {
+"nota": "hay que acreditar solvencia (facturación o trabajos previos)",
+"puede": false
+},
 "eus-1433842": {
 "nota": "hay que acreditar solvencia (facturación o trabajos previos)",
 "puede": false
@@ -8028,10 +8040,10 @@
 },
 "ultimas": {
 "agregadas": "2026-12-30T02:00:10.317+01:00",
-"cataluna": "2026-12-28T20:46:00+01:00",
+"cataluna": "2026-12-29T21:46:00+01:00",
 "estado": "2026-12-29T20:06:01.636+01:00",
 "euskadi": "2026-12-28T00:00:00+01:00",
-"galicia": "2026-12-30T08:45:00+01:00"
+"galicia": "2026-12-30T12:52:00+01:00"
 }
 },
 "obn_boib": 12380,
