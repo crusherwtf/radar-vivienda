@@ -7934,6 +7934,14 @@
 "nota": "pliegos no descargables o ilegibles",
 "puede": false
 },
+"21241422": {
+"nota": "hay que acreditar solvencia (facturación o trabajos previos)",
+"puede": false
+},
+"21241472": {
+"nota": "piden haber facturado al menos 183.000 € al año",
+"puede": false
+},
 "cat-300947828": {
 "nota": "procedimiento abreviado: no piden facturación, trabajos previos ni personal cualificado",
 "puede": true
@@ -8073,13 +8081,17 @@
 "eus-1446106": {
 "nota": "hay que acreditar solvencia (facturación o trabajos previos)",
 "puede": false
+},
+"eus-1446784": {
+"nota": "hay que acreditar solvencia (facturación o trabajos previos)",
+"puede": false
 }
 },
 "ultimas": {
 "agregadas": "2026-12-31T02:11:44.012+01:00",
 "cataluna": "2026-12-30T23:50:00+01:00",
-"estado": "2026-12-30T19:55:20.215+01:00",
-"euskadi": "2026-12-29T00:00:00+01:00",
+"estado": "2026-12-31T19:53:49.819+01:00",
+"euskadi": "2026-12-30T00:00:00+01:00",
 "galicia": "2026-12-30T22:43:00+01:00"
 }
 },
