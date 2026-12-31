@@ -17,6 +17,8 @@ jobs:
       RADAR_ORIGEN: ${{ secrets.RADAR_ORIGEN }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: master   # lo último de la rama: una pasada que esperó en cola traería el estado viejo y chocaría al guardar
       - name: ¿Toca ya?
         id: toca
         run: |
