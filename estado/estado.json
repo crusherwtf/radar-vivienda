@@ -6811,7 +6811,8 @@
 "21194448": "2026-12-25",
 "21223106": "2026-12-29",
 "cat-300947828": "2026-12-22",
-"cat-300970398": "2026-12-16"
+"cat-300970398": "2026-12-16",
+"cat-300986571": "2027-01-01"
 },
 "ens": {
 "20622760": "no",
@@ -8066,6 +8067,10 @@
 "nota": "piden haber facturado al menos 81.675 € al año",
 "puede": false
 },
+"cat-300986571": {
+"nota": "contrato menor: no piden facturación, trabajos previos ni personal cualificado (mencionan el ENS: parece básico)",
+"puede": true
+},
 "eus-1433842": {
 "nota": "hay que acreditar solvencia (facturación o trabajos previos)",
 "puede": false
@@ -8093,7 +8098,7 @@
 },
 "ultimas": {
 "agregadas": "2027-01-01T01:00:14.264+01:00",
-"cataluna": "2026-12-30T23:50:00+01:00",
+"cataluna": "2026-12-31T18:00:00+01:00",
 "estado": "2026-12-31T19:53:49.819+01:00",
 "euskadi": "2026-12-30T00:00:00+01:00",
 "galicia": "2026-12-30T22:43:00+01:00"
