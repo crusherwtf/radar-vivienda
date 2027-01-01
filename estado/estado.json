@@ -7942,6 +7942,10 @@
 "nota": "piden haber facturado al menos 183.000 € al año",
 "puede": false
 },
+"21242417": {
+"nota": "pliegos no descargables o ilegibles",
+"puede": false
+},
 "cat-300947828": {
 "nota": "procedimiento abreviado: no piden facturación, trabajos previos ni personal cualificado",
 "puede": true
@@ -8088,7 +8092,7 @@
 }
 },
 "ultimas": {
-"agregadas": "2026-12-31T02:11:44.012+01:00",
+"agregadas": "2027-01-01T01:00:14.264+01:00",
 "cataluna": "2026-12-30T23:50:00+01:00",
 "estado": "2026-12-31T19:53:49.819+01:00",
 "euskadi": "2026-12-30T00:00:00+01:00",
